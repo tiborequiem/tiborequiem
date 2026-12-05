@@ -3,7 +3,7 @@
 
 I'm [Tibo](https://github.com/tiborequiem)
 
-I build stuff.
+I build and train ML models and as of now getting better at backend systems I also leetcode daily, 
  
 
 <div align="center">
