@@ -20,4 +20,6 @@ status     = "probably debugging at 2 am"
 
 <div align="center">
   <img src="./banner.gif" alt="banner" width="100%" />
+  <br />
+  <img src="./pet.png" alt="pet" width="120" />
 </div>
