@@ -7,7 +7,7 @@ I build stuff.
   <img src="./pet.png" alt="pet" width="120" />
 
 <div align="center">
-  <img src="./banner.gif" alt="banner" width="100%" />
+  <img src="./banner.svg" alt="banner" width="100%" />
   <br />
 
 </div>
